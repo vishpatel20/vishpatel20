@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Vishal Patel 👋
 
-<!--
-**vishpatel20/vishpatel20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer II at Teradyne with experience in:
 
-Here are some ideas to get you started:
+- Embedded Systems
+- CI/CD & Jenkins
+- Linux & Security
+- DevOps
+- Build Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+I am currently transitioning into AI Engineering and building production AI systems involving:
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- MLOps
+- Kubernetes
+- Jenkins AI Automation
+
+## Current Projects
+
+- Enterprise RAG Assistant
+- Jenkins AI Troubleshooter
+- AI DevOps Agent
+- Local LLM Lab
+
+## Technologies
+
+C++ | Python | Jenkins | Docker | Kubernetes | Linux | Git
+
+## Connect With Me
+
+LinkedIn: www.linkedin.com/in/vishalpatel2022
+Email: pvish216@gmail.com
